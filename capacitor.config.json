@@ -1,0 +1,10 @@
+{
+  "appId": "mg.rigoberto.gestion.agequiz",
+  "appName": "AGE Quiz",
+  "webDir": "www",
+  "server": {
+    "url": "https://age-gestion-quiz.rigobertojeanemady.workers.dev/",
+    "cleartext": false,
+    "errorPath": "offline.html"
+  }
+}
