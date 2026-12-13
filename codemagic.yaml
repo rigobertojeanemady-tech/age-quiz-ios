@@ -16,7 +16,7 @@ workflows:
       - name: Build iOS (Unsigned)
         script: |
           cd ios/App
-          xcodebuild -workspace App.xcworkspace -scheme App -configuration Release -sdk iphoneos -derivedDataPath build CODE_SIGNING_ALLOWED=NO
+          xcodebuild -project App.xcodeproj -scheme App -configuration Release -sdk iphoneos -derivedDataPath build CODE_SIGNING_ALLOWED=NO
     artifacts:
       - ios/App/build/Build/Products/Release-iphoneos/*.app
       - /tmp/xcodebuild_logs/*.log
